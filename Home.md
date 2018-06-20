@@ -6,4 +6,4 @@ Once completed, you can use the Swagger UI at **/api-docs** to visualize and int
 
 ### Swagger UI screenshot
 
-![Swagger UI screenshot](https://github.com/rbw0/lapdance/wiki/raw/master/flasgger-screendump.png)
+![Swagger UI screenshot](https://github.com/rbw0/lapdance/wiki/flasgger-screendump.png)
