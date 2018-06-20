@@ -5,9 +5,9 @@
 [[Routes]]
 
 # Installation
-[[Using Docker]]
+[[Quick and easy]]
 
-[[Local]]
+[[Manual install]]
 
 # Configuration
 [[Core]]
