@@ -5,6 +5,8 @@
 [[Routes]]
 
 # Installation
+[[Info]]
+
 [[Production]]
 
 [[Development]]
