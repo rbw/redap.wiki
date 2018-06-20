@@ -3,7 +3,7 @@ This guide assumes you're running a non-obsolete version of [Docker](https://doc
 If you need to install or upgrade, use one of the [guides at docker.com](https://docs.docker.com/install).
 
 ### Install
-The Lapdance home directory  ~/.lapdance—containing logs, helper scripts and settings—is automatically created when installing.
+The Lapdance home directory  ~/.lapdance—containing logs, helper scripts and settings—is automatically installed when creating the container.
 
 Click [here](https://github.com/rbw0/lapdance/wiki/Lapdance-homedir) for more info on this.
 
