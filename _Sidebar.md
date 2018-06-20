@@ -7,9 +7,9 @@
 # Installation
 [[Info]]
 
-[[Production]]
+[[Docker]]
 
-[[Development]]
+[[Local]]
 
 # Configuration
 [[Core]]
