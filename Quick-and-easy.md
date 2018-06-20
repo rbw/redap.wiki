@@ -33,12 +33,12 @@ There are help pages describing each type in detail:
 - [LDAP containers](https://github.com/rbw0/lapdance/wiki/LDAP-Containers)
 
 
-4. Restart the container
+**4. Restart the container**
 ```bash
 $ ~/.lapdance/scripts/manage.sh restart
 ```
 
-5. Add an API key
+**5. Add an API key**
 ```bash
 $ cd ~/.lapdance/scripts
 $ ./keys add "my first key"
@@ -46,5 +46,5 @@ $ ./keys add "my first key"
 
 &nbsp;
 
-Done! Now point a web browser to http://127.0.0.1:5000/api-docs, click **authorize** to use the API key you just generated.
+*Woho! Now point a web browser to http://127.0.0.1:5000/api-docs, click **authorize** to use the API key you just generated.*
 
