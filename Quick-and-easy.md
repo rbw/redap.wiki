@@ -3,6 +3,11 @@ This guide assumes you're running a non-obsolete version of [Docker](https://doc
 If you need to install or upgrade, use one of the [guides at docker.com](https://docs.docker.com/install).
 
 ### Install
+The Lapdance home directory  ~/.lapdance—containing logs, helper scripts and settings—is automatically created when installing.
+
+Click [here](https://github.com/rbw0/lapdance/wiki/Core) for more info on this.
+
+&nbsp;
 
 **1. Download the compose file**
 
@@ -41,5 +46,5 @@ $ ./keys add "my first key"
 
 &nbsp;
 
-Done! Now point a web browser to http://127.0.0.1:5000/api-docs, click "authorize" and use the just generated API key.
+Done! Now point a web browser to http://127.0.0.1:5000/api-docs, click **authorize** to use the API key you just generated.
 
