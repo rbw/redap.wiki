@@ -5,8 +5,6 @@
 [[Routes]]
 
 # Installation
-[[Info]]
-
 [[Docker]]
 
 [[Local]]
