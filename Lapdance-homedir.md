@@ -1,6 +1,7 @@
 ### Structure
 
 ```
+### Directory structure ###
 .
 ├── logs
 │   ├── application.log
