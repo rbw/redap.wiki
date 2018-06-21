@@ -14,7 +14,7 @@
 
 [[LDAP client]]
 
-[[LDAP containers]]
+[[User and Group containers]]
 
 # Other
 [[Manage API keys]]
