@@ -14,6 +14,9 @@
 _settings/core.yaml_
 
 ```yaml
+# Can be either `api_key` or `disabled` currently
 auth_type: api_key
+
+# SQLAlchemy connection string
 database_uri: 'sqlite+pysqlite:///.db/lapdance.db'
 ```
