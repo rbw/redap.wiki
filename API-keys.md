@@ -1,6 +1,6 @@
 Lapdance comes with a simple CLI for managing API keys:
 
-If containerized: use **keys.sh** from ~/.lapdance/scripts
+If containerized: use **keys.sh** in ~/.lapdance/scripts
 
 **Creating a new API key**
 ```bash
