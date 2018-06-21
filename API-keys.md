@@ -1,4 +1,4 @@
-Lapdance comes with a simple CLI tool for managing API keys:
+Lapdance comes with a simple CLI for managing API keys:
 
 If containerized: use **keys.sh** from ~/.lapdance/scripts
 
