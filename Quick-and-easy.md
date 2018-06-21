@@ -46,5 +46,5 @@ $ ./keys add "my first key"
 
 &nbsp;
 
-*Woho! Now point a web browser to http://127.0.0.1:5000/api-docs, click **authorize** to use the API key you just generated.*
+*Woho! Now point a web browser to http://127.0.0.1:5000/api-docs and click **authorize** to use the API key you just generated.*
 
