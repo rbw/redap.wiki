@@ -16,5 +16,8 @@
 
 [[LDAP containers]]
 
-# Auth
-[[API keys]]
+# Other
+[[Manage API keys]]
+
+[[Query filters]]
+
