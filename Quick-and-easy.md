@@ -19,7 +19,7 @@ $ wget https://raw.githubusercontent.com/rbw0/lapdance/master/examples/docker-co
 ```bash
 $ docker-compose up -d
 ```
-- *This will start up the container and generate settings, scripts and logs in ~/.lapdance*
+- *This will create the container and generate settings, scripts and logs in ~/.lapdance*
 
 &nbsp;
 
