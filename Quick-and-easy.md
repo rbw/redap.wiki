@@ -30,7 +30,7 @@ Application settings can be found in ~/.lapdance/settings
 There are help pages describing each type in detail:
 - [Core settings](https://github.com/rbw0/lapdance/wiki/Core)
 - [LDAP client settings](https://github.com/rbw0/lapdance/wiki/LDAP-client)
-- [LDAP containers](https://github.com/rbw0/lapdance/wiki/LDAP-Containers)
+- [User and Group containers](https://github.com/rbw0/lapdance/wiki/User-and-Group-containers)
 
 
 **4. Restart the container**
