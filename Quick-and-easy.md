@@ -15,7 +15,7 @@ Click [here](https://github.com/rbw0/lapdance/wiki/Application-home) for more in
 $ wget https://raw.githubusercontent.com/rbw0/lapdance/master/examples/docker-compose.yml
 ```
 
-**2. Modify if needed, then run:**
+**2. Modify as needed, then:**
 ```bash
 $ docker-compose up -d
 ```
