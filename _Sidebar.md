@@ -16,6 +16,13 @@
 
 [[User and Group containers]]
 
+# Schemas
+[[Working with schemas]]
+
+[[Active directory]]
+
+[[FreeIPA]]
+
 # Other
 [[Manage API keys]]
 
