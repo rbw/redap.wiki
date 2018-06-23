@@ -14,7 +14,7 @@
 
 [[LDAP client]]
 
-[[User and Group containers]]
+[[User and Group schemas]]
 
 # Schemas
 [[Working with schemas]]
