@@ -8,5 +8,5 @@ To get started with profile defaults, all you need to do is set `relative_dn` in
 
 &nbsp;
 
-[Want to make overrides or roll your own?](https://github.com/rbw0/lapdance/wiki/Schemas)
+[Want to make overrides or roll your own?](https://github.com/rbw0/lapdance/wiki/Working-with-schemas)
 
