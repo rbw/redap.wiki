@@ -20,7 +20,7 @@ You _must_ define an **ID** field pointing at a **unique LDAP property**, e.g. s
 
 | Name                 | required | data type | default value   | notes                    |
 | -------------------- | -------- | --------- | --------------- | ------------------------ |
-| ldap_name            | yes      | string    |                 | LDAP attribute name      |
+| ref            | yes      | string    |                 | LDAP attribute name      |
 | type                 | yes      | string    | string          | Data type                | 
 
 &nbsp;
@@ -47,27 +47,27 @@ required_fields:
 fields:
   id:
     type: string
-    ldap_name: sAMAccountName
+    ref: sAMAccountName
   name:
     type: string
-    ldap_name: cn
+    ref: cn
   distinguished_name:
     type: string
-    ldap_name: distinguishedName
+    ref: distinguishedName
   email:
     type: string
-    ldap_name: mail
+    ref: mail
   last_name:
     type: string
-    ldap_name: sn
+    ref: sn
   first_name:
     type: string
-    ldap_name: givenName
+    ref: givenName
   last_logon:
     type: string
-    ldap_name: lastLogon
+    ref: lastLogon
   logon_count:
     type: string
-    ldap_name: logonCount
+    ref: logonCount
 ``` 
 
