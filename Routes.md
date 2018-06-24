@@ -1,8 +1,10 @@
-Hint: Use the **/api-docs** resource to visulize and interact with the APIs.
+**Swagger UI**
+
+Check out */api-docs* if you'd like to visualize and interact with the API's resources without having any of the implementation logic in place.
 
 &nbsp;
 
-**User routes overview**
+**Users overview**
 
 *path: /api/users*
 
@@ -13,7 +15,7 @@ Hint: Use the **/api-docs** resource to visulize and interact with the APIs.
 | /<user_id>	       	      | GET    | Show user                       |
 | /<user_id>	       	      | DELETE | Delete user                     |
 | /<user_id>	       	      | PUT    | Update user                     |
-| /<user_id>/authenticate     |	POST   | Authenticates user              |
+| /<user_id>/authenticate     |	POST   | Authenticate user               |
 | /<user_id>/groups           |	GET    | List of memberships             |
 | /<user_id>/enable	      | PUT    | Enable user                     |
 | /<user_id>/disable          |	PUT    | Disable user                    |
@@ -23,7 +25,7 @@ Hint: Use the **/api-docs** resource to visulize and interact with the APIs.
 
 &nbsp;
 
-**Group routes**
+**Groups overview**
 
 | Resource	                   | Method | Description                     |
 | -------------------------------- | ------ | ------------------------------- |
