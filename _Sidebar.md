@@ -17,7 +17,7 @@
 [[Users and Groups]]
 
 # Schemas
-[[General info]]
+[[Using]]
 
 [[Active Directory Profile]]
 
