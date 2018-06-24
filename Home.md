@@ -1,6 +1,6 @@
 ### Getting started
 
-Use one of the installation guides to get up-and-running fast:
+Use one of the installation guides to get up-and-running quickly:
 - [Docker](https://github.com/rbw0/lapdance/wiki/Docker-install): Covers how to set up Lapdance using a container complete with WSGI and Nginx—Ready for production.
 - [Manual](https://github.com/rbw0/lapdance/wiki/Manual-install): Helps you get the application server running in a testing environment—For development purposes.
 
