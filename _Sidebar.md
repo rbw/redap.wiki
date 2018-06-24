@@ -14,7 +14,7 @@
 
 [[LDAP client]]
 
-[[User and Group schemas]]
+[[Schemas]]
 
 # Schemas
 [[Working with schemas]]
