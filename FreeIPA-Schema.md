@@ -11,51 +11,57 @@ Any of the *top nodes* can be overridden by custom values.
 ```yaml
 classes:
   - top
+  - inetorgperson
   - person
-  - organizationalPerson
-  - user
+  - organizationalperson
+  - inetuser
+  - posixaccount
+  - ipaobject
 
 hidden_fields:
-  - distinguished_name
+  - uid_number
+  - gid_number
 
 required_fields: 
   - id
-  - email
+  - home
+  - shell
   - name
+  - email
   - last_name
   - first_name
 
 fields:
     id:
       type: string
-      ref: sAMAccountName
+      ref: uid
+    uid_number:
+      type: integer
+      ref: uidNumber
+      default: -1
+    gid_number:
+      type: integer
+      ref: gidNumber
+      default: -1
+    home:
+      type: string
+      ref: homedirectory
+    shell:
+      type: string
+      ref: loginshell
     name:
       type: string
       ref: cn
     email:
       type: string
       ref: mail
-    distinguished_name:
-      type: string
-      ref: distinguishedName
     last_name:
       type: string
       ref: sn
     first_name:
       type: string
       ref: givenName
-    last_logon:
-      type: integer
-      ref: lastLogon
-    logon_count:
-      type: integer
-      ref: logonCount
-    created_at:
-      type: string
-      ref: whenCreated
-    updated_at: 
-      type: string,
-      ref: whenChanged
+
 ```
 
 ### Group
@@ -66,10 +72,14 @@ fields:
 
 classes:
   - top
-  - group
+  - groupofnames
+  - nestedgroup
+  - posixGroup
+  - ipausergroup
+  - ipaobject
 
 hidden_fields:
-  - distinguished_name
+  - gid_number
 
 required_fields: 
   - id
@@ -82,13 +92,4 @@ fields:
     description:
       type: string
       ref: description
-    distinguished_name:
-      type: string
-      ref: distinguishedName
-    created_at:
-      type: string
-      ref: whenCreated
-    updated_at:
-      type: string
-      ref: whenChanged
 ```
