@@ -29,4 +29,4 @@ $ flask run
 
 &nbsp;
 
-*Woho! Now point a web browser to http://127.0.0.1:5000/api-docs and click **authorize** to use the API key you just generated.*
+*Point a web browser to http://127.0.0.1:5000/api-docs and click **authorize** to use the API key you just generated.*
