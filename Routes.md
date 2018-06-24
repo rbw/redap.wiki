@@ -2,7 +2,7 @@ Hint: Use the **/api-docs** resource to visulize and interact with the APIs.
 
 &nbsp;
 
-**User routes**
+**User routes overview**
 
 *path: /api/users*
 
@@ -13,6 +13,7 @@ Hint: Use the **/api-docs** resource to visulize and interact with the APIs.
 | /<user_id>	       	      | GET    | Show user                       |
 | /<user_id>	       	      | DELETE | Delete user                     |
 | /<user_id>	       	      | PUT    | Update user                     |
+| /<user_id>/authenticate     |	POST   | Authenticates user              |
 | /<user_id>/groups           |	GET    | List of memberships             |
 | /<user_id>/enable	      | PUT    | Enable user                     |
 | /<user_id>/disable          |	PUT    | Disable user                    |
