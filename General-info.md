@@ -1,4 +1,4 @@
-### General
+### Schemas
 When using a `directory_type`, most of the schema is populated for you—to get started with defaults, simply set a `relative_dn` for User *user.yml* and Group *group.yml*.
 
 **Overrides**
