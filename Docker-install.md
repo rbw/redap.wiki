@@ -30,7 +30,7 @@ Application settings can be found in ~/.lapdance/settings
 There are help pages describing each type in detail:
 - [Core settings](https://github.com/rbw0/lapdance/wiki/Core)
 - [LDAP client settings](https://github.com/rbw0/lapdance/wiki/LDAP-client)
-- [User and Group containers](https://github.com/rbw0/lapdance/wiki/User-and-Group-containers)
+- [User and Group schemas](https://github.com/rbw0/lapdance/wiki/User-and-Group-containers)
 
 
 **4. Restart the container**
@@ -46,5 +46,5 @@ $ ./keys add "my first key"
 
 &nbsp;
 
-*Woho! Now point a web browser to http://127.0.0.1:5000/api-docs and click **authorize** to use the API key you just generated.*
+*Point a web browser to http://127.0.0.1:5000/api-docs and click **authorize** to use the API key you just generated.*
 
