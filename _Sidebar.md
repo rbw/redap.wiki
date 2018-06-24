@@ -16,14 +16,12 @@
 
 [[Users and Groups]]
 
+# Schemas
 [[Schemas]]
 
-# Schemas
-[[Working with schemas]]
+[[Active Directory Profile]]
 
-[[Active directory]]
-
-[[FreeIPA]]
+[[FreeIPA Profile]]
 
 # Other
 [[Manage API keys]]
