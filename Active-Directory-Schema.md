@@ -1,6 +1,6 @@
 ### Active Directory default schema profile
 
-These schemas are automatically applied when setting `directory_type` to **ad**.
+These profiles are automatically applied when setting `directory_type` to **ad**.
 
 Any of the *top nodes* can be overridden by custom values.
 
