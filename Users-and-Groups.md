@@ -6,7 +6,7 @@ When using a `directory_type`, most of the schema is populated for you—to get 
 
 You might want to override some (or all) parts of the schema; check out the default profiles to get started:
 
-- [Active Directory](https://github.com/rbw0/lapdance/wiki/Active-Directory-Schema)
-- [FreeIPA](https://github.com/rbw0/lapdance/wiki/FreeIPA-Schema)
+- [Active Directory](https://github.com/rbw0/lapdance/wiki/Active-Directory-Profile)
+- [FreeIPA](https://github.com/rbw0/lapdance/wiki/FreeIPA-Profile)
 
 
