@@ -5,7 +5,7 @@
 [[Routes]]
 
 # Installation
-[[Quick and easy]]
+[[Docker install]]
 
 [[Manual install]]
 
