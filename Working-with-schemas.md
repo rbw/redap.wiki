@@ -2,8 +2,8 @@
 
 You might want to override some parts of the schema, or roll your own? check out the default profiles to get started with this:
 
-- [Active Directory](https://github.com/rbw0/lapdance/wiki/Active-Directory-Profile)
-- [FreeIPA](https://github.com/rbw0/lapdance/wiki/FreeIPA-Profile)
+- [Active Directory](https://github.com/rbw0/redap/wiki/Active-Directory-Profile)
+- [FreeIPA](https://github.com/rbw0/redap/wiki/FreeIPA-Profile)
 
 &nbsp;
 

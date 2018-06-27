@@ -3,44 +3,44 @@ This guide assumes you're running a non-obsolete version of [Docker](https://doc
 If you need to install or upgrade, use one of the [guides at docker.com](https://docs.docker.com/install).
 
 ### Install
-The Lapdance home directory  ~/.lapdance—containing logs, helper scripts and settings—is automatically installed when creating the container.
+The Redap home directory  ~/.redap—containing logs, helper scripts and settings—is automatically installed when creating the container.
 
-Click [here](https://github.com/rbw0/lapdance/wiki/Application-home) for more info on this.
+Click [here](https://github.com/rbw0/redap/wiki/Application-home) for more info on this.
 
 &nbsp;
 
 **1. Download the compose file**
 
 ```bash
-$ wget https://raw.githubusercontent.com/rbw0/lapdance/master/examples/docker-compose.yml
+$ wget https://raw.githubusercontent.com/rbw0/redap/master/examples/docker-compose.yml
 ```
 
 **2. Modify as needed, then:**
 ```bash
 $ docker-compose up -d
 ```
-- *This will create the container and generate settings, scripts and logs in ~/.lapdance*
+- *This will create the container and generate settings, scripts and logs in ~/.redap*
 
 &nbsp;
 
 **3. Update settings**
 
-Application settings can be found in ~/.lapdance/settings
+Application settings can be found in ~/.redap/settings
 
 There are help pages describing each type in detail:
-- [Core settings](https://github.com/rbw0/lapdance/wiki/Core)
-- [LDAP client settings](https://github.com/rbw0/lapdance/wiki/LDAP-client)
-- [Users and Groups](https://github.com/rbw0/lapdance/wiki/Users-and-Groups)
+- [Core settings](https://github.com/rbw0/redap/wiki/Core)
+- [LDAP client settings](https://github.com/rbw0/redap/wiki/LDAP-client)
+- [Users and Groups](https://github.com/rbw0/redap/wiki/Users-and-Groups)
 
 
 **4. Restart the container**
 ```bash
-$ ~/.lapdance/scripts/manage.sh restart
+$ ~/.redap/scripts/manage.sh restart
 ```
 
 **5. Add an API key**
 ```bash
-$ cd ~/.lapdance/scripts
+$ cd ~/.redap/scripts
 $ ./keys add "my first key"
 ```
 

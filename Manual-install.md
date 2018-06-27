@@ -1,10 +1,10 @@
-This guide covers how to install Lapdance *without* WSGI and Nginx, instead we'll use the Flask built-in Werkzeug development server with debugging enabled—that is, this guide should *NOT* be used for production deployments.
+This guide covers how to install Redap *without* WSGI and Nginx, instead we'll use the Flask built-in Werkzeug development server with debugging enabled—that is, this guide should *NOT* be used for production deployments.
 
 &nbsp;
 
-**1. Clone the Lapdance repository**
+**1. Clone the Redap repository**
 ```bash
-$ git clone https://github.com/rbw0/lapdance.git
+$ git clone https://github.com/rbw0/redap.git
 ```
 
 **2. Install dependencies**

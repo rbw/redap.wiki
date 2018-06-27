@@ -1,4 +1,4 @@
-Currently, Lapdance provides CRUD support for LDAP-conformant directory servers, with extras for Active Directory.
+Currently, Redap provides CRUD support for LDAP-conformant directory servers, with extras for Active Directory.
 
 The long-term goal is to provide helpers for common operations in other, also popular LDAP directory servers.
 

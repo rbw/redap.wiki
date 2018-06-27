@@ -3,7 +3,7 @@
 
 | Name           | required | data type | default value                      | notes                   |
 | ---------------| -------- | --------- | ---------------------------------- | ------------------------|
-| database_uri   | no       | string    | sqlite+pysqlite:///lapdance.db     | SQLAlchemy database URI |
+| database_uri   | no       | string    | sqlite+pysqlite:///redap.db     | SQLAlchemy database URI |
 | auth_type      | no       | enum      | disabled                           | ['api_key', 'disabled'] |
 
 
@@ -18,5 +18,5 @@ _settings/core.yaml_
 auth_type: api_key
 
 # SQLAlchemy connection string
-database_uri: 'sqlite+pysqlite:///.db/lapdance.db'
+database_uri: 'sqlite+pysqlite:///.db/redap.db'
 ```
