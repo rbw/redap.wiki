@@ -23,7 +23,7 @@ One or more properties in these schemas may be overridden with new values in *us
 
 ### Fields
 
-If defining your own set of `fields`, an '**id**' field with reference `ref` to a unique attribute in the directory is *required*. Additionally, if the `directory-type` is '**ad**', you're required to define a field with reference to the '**cn**' attribute.
+If defining your own set of `fields`, an '**id**' field with reference `ref` to a unique attribute in the directory is *required*. Additionally, if the `directory_type` is '**ad**', you're required to define a field with reference to the '**cn**' attribute.
 
 
 | Name           | required | data type | default value   | notes                    |
