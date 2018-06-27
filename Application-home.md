@@ -1,4 +1,4 @@
-Installing the Redap container provides you with an application home in *~/.redap* containing the application's database, settings, logs and helper scripts.
+Installing the Redap container provides you with an application home in *~/.redap* containing its database, settings, logs and helper scripts.
 
 ```
 ~/.redap
