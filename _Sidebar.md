@@ -2,6 +2,8 @@
 
 [[Supported servers]]
 
+[[Application home]]
+
 [[Routes]]
 
 # Installation
@@ -23,9 +25,7 @@
 
 [[FreeIPA Profile]]
 
-# Other
+# Usage
 [[Manage API keys]]
 
 [[Query filters]]
-
-[[Application home]]
