@@ -1,9 +1,11 @@
-**Overrides**
+**Default profiles**
 
-You might want to override some parts of the schema, or roll your own? check out the default profiles to get started with this:
+A schema profile is automatically applied when using a `directory_type` other than *custom*.
 
 - [Active Directory](https://github.com/rbw0/redap/wiki/Active-Directory-Profile)
 - [FreeIPA](https://github.com/rbw0/redap/wiki/FreeIPA-Profile)
+
+One or more properties in these schemas may be overridden with new values in *user.yml* or *group.yml*.
 
 &nbsp;
 
@@ -11,12 +13,11 @@ You might want to override some parts of the schema, or roll your own? check out
 
 | Name                 | required | data type | default value   | notes                                      |
 |--------------------- | -------- | --------- | --------------- | ------------------------------------------ |
-| classes              | yes      | list      |                 | Object classes for this container          |
-| relative_dn          | no       | string    |                 | Relative DN (to base DN)                   |
-| default_filter       | no       | string    |                 | Default filter applied to all queries      |
+| classes              | yes      | list      |                 | Object classes for this schema             |
+| relative_dn          | no       | string    |                 | Relative to core.base_dn                   |
 | required_fields      | no       | list      | [ ]             | List of required fields on update/insert   |
-| hidden_fields        | no       | list      | [ ]             | Queryable fields hidden in output          |
-| fields               | yes      | list      |                 | Mappings, types and constraints for fields |
+| hidden_fields        | no       | list      | [ ]             | Hide these fields in the JSON response     |
+| fields               | yes      | list      |                 | Field type and reference                   |
 
 &nbsp;
 
