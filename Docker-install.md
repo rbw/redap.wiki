@@ -19,7 +19,6 @@ $ wget https://raw.githubusercontent.com/rbw0/redap/master/examples/docker-compo
 ```bash
 $ docker-compose up -d
 ```
-- *This will create the container and generate settings, scripts and logs in ~/.redap*
 
 &nbsp;
 
