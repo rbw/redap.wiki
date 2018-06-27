@@ -1,4 +1,4 @@
-The `filter` query parameter may utilize the ldap3 Simplified Query Language.
+The `filter` query parameter may utilize the ldap3 *Simplified Query Language*.
 
 **Examples**
 
