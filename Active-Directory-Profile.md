@@ -1,9 +1,3 @@
-### Active Directory default schema profile
-
-These profiles are automatically applied when setting `directory_type` to **ad**.
-
-Any of the *top nodes* can be overridden by custom values.
-
 ### User
 
 - file: *settings/user.yml*
