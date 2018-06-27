@@ -1,11 +1,14 @@
-**Default profiles**
+**Schemas**
 
-A schema profile is automatically applied when using a `directory_type` other than *custom*.
+Redap needs to know where to look for objects in order to interact with them. This is done using schemas.
+
+Profile schema defaults for User and Group are automatically applied when using a `directory_type` other than *custom*.
 
 - [Active Directory](https://github.com/rbw0/redap/wiki/Active-Directory-Profile)
 - [FreeIPA](https://github.com/rbw0/redap/wiki/FreeIPA-Profile)
 
-One or more properties in these schemas may be overridden with new values in *user.yml* or *group.yml*.
+One or more properties in these schemas may be overridden with new values (in *user.yml* or *group.yml*).
+
 
 &nbsp;
 
@@ -30,5 +33,4 @@ If defining your own set of `fields`, an '**id**' field with reference `ref` to 
 | -------------- | -------- | --------- | --------------- | ------------------------ |
 | ref            | yes      | string    |                 | Directory attribute name |
 | type           | yes      | string    | string          | Data type                | 
-
-
+| default        | no       | string    |                 | Default value            | 
