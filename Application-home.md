@@ -6,9 +6,9 @@ Installing the Redap container provides you with an application home in *~/.reda
 ├── logs
 │   ├── application.log (Redap application logs)
 │   └── requests.log (Nginx request logs)
-├── certs
-│   ├── cert.crt (Public SSL key)
-│   └── cert.key (Private SSL key)
+├── certs (SSL keys)
+│   ├── cert.crt
+│   └── cert.key
 ├── scripts
 │   ├── keys.sh (Redap API key CLI)
 │   └── manage.sh (Shortcut for performing docker operations on the container)
