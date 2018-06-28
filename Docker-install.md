@@ -3,7 +3,7 @@ This guide assumes you're running a non-obsolete version of [Docker](https://doc
 If you need to install or upgrade, use one of the [guides at docker.com](https://docs.docker.com/install).
 
 ### Install
-The Redap home directory  ~/.redap—containing logs, helper scripts and settings—is automatically installed when creating the container.
+The Redap home directory  ~/.redap—containing database, SSL certs, logs, helper scripts and settings—is automatically installed when creating the container.
 
 Click [here](https://github.com/rbw0/redap/wiki/Application-home) for more info on this.
 
