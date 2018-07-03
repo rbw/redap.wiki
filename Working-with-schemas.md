@@ -2,7 +2,7 @@
 
 Redap needs to know where to look for objects in order to interact with them. This is done using schemas.
 
-Profile schema defaults for User and Group are automatically applied when using a `directory_type` other than *custom*.
+Profile schema-defaults for User and Group are automatically applied when using a `directory_type` other than *custom*.
 
 - [Active Directory](https://github.com/rbw0/redap/wiki/Active-Directory-Profile)
 - [FreeIPA](https://github.com/rbw0/redap/wiki/FreeIPA-Profile)
