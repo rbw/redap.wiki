@@ -2,11 +2,14 @@
 
 [[Supported servers]]
 
-[[Client examples]]
-
 [[Application home]]
 
 [[Routes]]
+
+# Client examples
+
+[[Python]]
+
 
 # Installation
 [[Docker install]]
