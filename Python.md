@@ -44,7 +44,7 @@ print(c.request(['users']))
 **Getting a specific user**
 
 ```python
-# Sends a GET request to /api/users/manager*
+# Sends a GET request to /api/users/manager
 print(c.request(['users', 'manager']))
 ```
 
@@ -62,7 +62,7 @@ user_new = {
     'shell': '/bin/sh'
 }
 
-# Sends a POST request to /api/users, with the new_user payload
+# Sends a POST request to /api/users, with the user_new payload
 c.request(['users'], method='POST', json=new_user)
 ```
 
@@ -75,7 +75,7 @@ user_update = {
     'last_name': 'Mighton'
 }
 
-# Sends a PUT request to /api/users/monty, with a json payload
+# Sends a PUT request to /api/users/monty, with the user_update payload
 c.request(['users', 'monty'], method='PUT', json=user_update)
 ```
 
