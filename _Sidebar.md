@@ -2,6 +2,8 @@
 
 [[Supported servers]]
 
+[[Client examples]]
+
 [[Application home]]
 
 [[Routes]]
