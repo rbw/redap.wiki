@@ -14,11 +14,11 @@ The long-term goal is to provide helpers for common operations in other, also po
 | Set password                    | :heavy_check_mark: | :heavy_check_mark: |
 | Get members of group            | :heavy_check_mark: | :heavy_check_mark: |
 | Get memberships for user        | :heavy_check_mark: | :heavy_check_mark: |
-| Get nested members of group     | :heavy_check_mark: |                    |
-| Get nested memberships for user | :heavy_check_mark: |                    |
-| Group membership CRUD           | :heavy_check_mark: |                    |
+| Get nested members of group     | :heavy_check_mark: | WIP                |
+| Get nested memberships for user | :heavy_check_mark: | WIP                |
+| Group membership CRUD           | :heavy_check_mark: | WIP                |
 | Enable/disable user             | :heavy_check_mark: |                    |
 | Password-never-expires          | :heavy_check_mark: |                    |
 | Unlock user                     | :heavy_check_mark: |                    |
-| Pagination                      |                    |                    |
+| Pagination                      | WIP                | WIP                |
 
