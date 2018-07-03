@@ -30,7 +30,7 @@ class RedapClient(object):
         return response.json()
 
 # Creates instance of the RedapClient class
-c = RedapClient(api_key='2d02e4a220c036daff6c4110275347b32665acfe51517cb9dc56e8cf93bea72a')
+c = RedapClient(api_key='<key>')
 ```
 
 
