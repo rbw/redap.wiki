@@ -1,4 +1,4 @@
-This guide covers how to install Redap *without* WSGI and Nginx, instead we'll use the Flask built-in Werkzeug development server with debugging enabled—that is, this guide should *NOT* be used for production deployments.
+This guide covers how to install Redap *without* WSGI and Nginx, instead we'll use the Flask built-in Werkzeug development server with debugging enabled—that is, this guide is *NOT* intended for production environments.
 
 &nbsp;
 
