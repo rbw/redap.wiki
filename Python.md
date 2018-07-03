@@ -52,7 +52,7 @@ print(c.request(['users', 'manager']))
 **Adding a user**
 
 ```python
-new_user = {
+user_new = {
     'id': 'monty',
     'email': 'monty@demo1.freeipa.org',
     'home': '/home/manager',
@@ -70,8 +70,13 @@ c.request(['users'], method='POST', json=new_user)
 **Updating a user**
 
 ```python
+user_update = {
+    'first_name': 'Ponty',
+    'last_name': 'Mighton'
+}
+
 # Sends a PUT request to /api/users/monty, with a json payload
-c.request(['users', 'monty'], method='PUT', json={'first_name': 'Ponty', 'last_name': 'Mighton'})
+c.request(['users', 'monty'], method='PUT', json=user_update)
 ```
 
 
