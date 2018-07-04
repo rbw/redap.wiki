@@ -34,14 +34,14 @@ c = RedapClient(api_key='<key>')
 ```
 
 
-**Getting a list of users**
+**Get list of users**
 
 ```python
 # Sends a GET request to /api/users
 print(c.request(['users']))
 ```
 
-**Getting a specific user**
+**Get specific user**
 
 ```python
 # Sends a GET request to /api/users/manager
@@ -49,7 +49,7 @@ print(c.request(['users', 'manager']))
 ```
 
 
-**Adding a user**
+**Add user**
 
 ```python
 user_new = {
@@ -67,7 +67,7 @@ c.request(['users'], method='POST', json=new_user)
 ```
 
 
-**Updating a user**
+**Update user**
 
 ```python
 user_update = {
