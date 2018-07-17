@@ -1,6 +1,6 @@
 **Schemas**
 
-Redap needs to know where to look for objects in order to interact with them. This is done using schemas.
+Schemas are used to describe the structure of a directory, while also providing the ability to create mappings, constraints, validation rules and more.
 
 Profile schema-defaults for User and Group are automatically applied when using a `directory_type` other than *custom*.
 
