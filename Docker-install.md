@@ -5,14 +5,14 @@ If you need to install or upgrade, use one of the [guides at docker.com](https:/
 ### Install
 The Redap home directory  ~/.redap—containing database, SSL certs, logs, helper scripts and settings—is automatically installed when creating the container.
 
-Click [here](https://github.com/rbw0/redap/wiki/Application-home) for more info on this.
+Click [here](https://github.com/rbw/redap/wiki/Application-home) for more info on this.
 
 &nbsp;
 
 **1. Download the compose file**
 
 ```bash
-$ wget https://raw.githubusercontent.com/rbw0/redap/master/examples/docker-compose.yml
+$ wget https://raw.githubusercontent.com/rbw/redap/master/examples/docker-compose.yml
 ```
 
 **2. Modify as needed, then:**
@@ -27,9 +27,9 @@ $ docker-compose up -d
 Application settings can be found in ~/.redap/settings
 
 There are help pages describing each type in detail:
-- [Core settings](https://github.com/rbw0/redap/wiki/Core)
-- [LDAP client settings](https://github.com/rbw0/redap/wiki/LDAP-client)
-- [Users and Groups](https://github.com/rbw0/redap/wiki/Users-and-Groups)
+- [Core settings](https://github.com/rbw/redap/wiki/Core)
+- [LDAP client settings](https://github.com/rbw/redap/wiki/LDAP-client)
+- [Users and Groups](https://github.com/rbw/redap/wiki/Users-and-Groups)
 
 
 **4. Restart the container**
